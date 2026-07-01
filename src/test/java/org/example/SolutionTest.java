@@ -15,7 +15,7 @@ class SolutionTest {
 
     @Test
     void backspaceCompare() {
-        Assertions.assertTrue(solution.backspaceCompareStack("ab#c","ad#c"));
-        Assertions.assertTrue(solution.backspaceCompareStack("y#fo##f","y#f#o##f"));
+        Assertions.assertTrue(solution.backspaceCompare("ab#c","ad#c"));
+        Assertions.assertTrue(solution.backspaceCompare("y#fo##f","y#f#o##f"));
     }
 }
